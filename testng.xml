@@ -1,0 +1,19 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="ElementMaster Suite" parallel="false">
+
+    <listeners>
+        <listener class-name="listeners.TestListener"/>
+    </listeners>
+
+    <test name="DemoQA UI Component Tests">
+        <classes>
+            <class name="tests.FormTest"/>
+            <class name="tests.WebTableTest"/>
+            <class name="tests.AlertWindowTest"/>
+            <class name="tests.FrameTest"/>
+            <class name="tests.WidgetTest"/>
+        </classes>
+    </test>
+
+</suite>
